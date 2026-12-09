@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# IDE and development tools
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Datasets
+data/*
+!data/.gitkeep
+
+# Model artifacts
+*.pt
+*.pth
+*.cbm
+*.onnx
+*.joblib
+*.pkl
+catboost_info/
+
+# Experiment tracking
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
