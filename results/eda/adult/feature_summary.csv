@@ -1,0 +1,15 @@
+feature,dtype,type,non_missing,missing_count,missing_pct,unique_non_missing
+age,int64,numerical,29305,0,0.0,72
+workclass,string,categorical,27638,1667,5.688449070124553,8
+fnlwgt,int64,numerical,29305,0,0.0,20164
+education,string,categorical,29305,0,0.0,16
+education-num,int64,numerical,29305,0,0.0,16
+marital-status,string,categorical,29305,0,0.0,7
+occupation,string,categorical,27628,1677,5.72257293977137,14
+relationship,string,categorical,29305,0,0.0,6
+race,string,categorical,29305,0,0.0,5
+sex,string,categorical,29305,0,0.0,2
+capital-gain,int64,numerical,29305,0,0.0,120
+capital-loss,int64,numerical,29305,0,0.0,94
+hours-per-week,int64,numerical,29305,0,0.0,93
+native-country,string,categorical,28806,499,1.7027810953762157,41

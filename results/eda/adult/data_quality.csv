@@ -1,0 +1,9 @@
+metric,value
+training_rows,29305
+feature_duplicate_excess_rows,17
+full_duplicate_excess_rows,16
+rows_in_repeated_feature_groups,34
+conflicting_feature_groups,1
+rows_in_conflicting_groups,2
+rows_with_missing_values,2144
+missing_cells,3843
